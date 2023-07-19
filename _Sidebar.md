@@ -1,8 +1,8 @@
 # 팀 바톤
 
 ### 팀 소개
+- [💪 팀 문화](https://github.com/woowacourse-teams/2023-baton/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
-### 팀 문화
 
 ### 💙 백엔드
 
