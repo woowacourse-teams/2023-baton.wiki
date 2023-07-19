@@ -1,6 +1,7 @@
 # 팀 바톤
 
 ### 팀 소개
+- [🖥️ 프로젝트 소개](https://github.com/woowacourse-teams/2023-baton/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [📚 팀원 사용 설명서](https://github.com/woowacourse-teams/2023-baton/wiki/%ED%8C%80%EC%9B%90-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 - [💪 팀 문화](https://github.com/woowacourse-teams/2023-baton/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
