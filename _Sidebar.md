@@ -10,4 +10,4 @@
 - [📕 프론트엔드 개발문서](https://github.com/woowacourse-teams/2023-baton/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 팀 원칙
-[📈 브랜치 전략](https://github.com/woowacourse-teams/2023-baton/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
+- [📈 브랜치 전략](https://github.com/woowacourse-teams/2023-baton/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
